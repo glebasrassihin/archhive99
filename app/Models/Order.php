@@ -7,8 +7,8 @@ use Illuminate\Database\Eloquent\Model;
 class Order extends Model
 {
     protected $fillable = [
-        'user_id', 'order_number', 'total_amount', 
-        'status', 'shipping_address', 'payment_method'
+        'user_id', 'order_number', 'total_amount', 'status',
+    'shipping_address', 'phone', 'payment_method', 'comment'
     ];
 
     public function user()
